@@ -1,4 +1,3 @@
-# Resources
 - https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
 - https://github.com/pages-themes/primer
 - https://github.com/jekyll/jekyll-seo-tag
